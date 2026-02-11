@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Task | To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>📝 To-Do Manager</h2>
+    <p class="subtitle">Add Your Tasks</p>
+
+    <input 
+      type="text" 
+      id="taskInput" 
+      placeholder="Enter your task" 
+      autocomplete="off"
+    >
+
+    <select id="taskPriority">
+      <option value="medium">Medium Priority</option>
+      <option value="high">High Priority</option>
+      <option value="low">Low Priority</option>
+    </select>
+
+    <button onclick="addTask()">Add Task</button>
+
+    <p id="message" class="message"></p>
+
+    <div class="controls-row">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search tasks by title"
+        autocomplete="off"
+      >
+
+      <select id="filterSelect">
+        <option value="all">All</option>
+        <option value="pending">Pending</option>
+        <option value="completed">Completed</option>
+      </select>
+
+      <select id="sortSelect">
+        <option value="date-desc">Newest First</option>
+        <option value="date-asc">Oldest First</option>
+        <option value="priority-high">Priority: High → Low</option>
+        <option value="priority-low">Priority: Low → High</option>
+      </select>
+
+      <button id="clearCompletedBtn">Clear Completed</button>
+    </div>
+
+    <div id="taskListMain" class="task-list"></div>
+
+    <a href="view.html" class="view-link">View All Tasks →</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
